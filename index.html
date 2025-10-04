@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Stargazers Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⭐ GitHub Stargazers Counter</h1>
+        <p class="subtitle">Count the total stars for any GitHub user's repositories</p>
+
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Enter GitHub username" autocomplete="off">
+            <button id="countBtn">Count Stars</button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching repositories...</p>
+        </div>
+
+        <div id="result" class="result hidden">
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalStars">0</div>
+                    <div class="stat-label">Total Stars</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalRepos">0</div>
+                    <div class="stat-label">Public Repositories</div>
+                </div>
+            </div>
+
+            <div id="topRepos" class="top-repos"></div>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
