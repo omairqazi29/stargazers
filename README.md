@@ -11,12 +11,15 @@ A simple web app that counts the total number of stars across all public reposit
 - 📱 Responsive design
 - ⚡ Real-time GitHub API integration
 
+## Live Demo
+
+Visit: [https://omairqazi29.github.io/stargazers/](https://omairqazi29.github.io/stargazers/)
+
 ## How to Use
 
-1. Open `index.html` in your web browser
-2. Enter a GitHub username
-3. Click "Count Stars" or press Enter
-4. View the total stars and top repositories
+1. Enter a GitHub username
+2. Click "Count Stars" or press Enter
+3. View the total stars and top repositories
 
 ## Technologies Used
 
